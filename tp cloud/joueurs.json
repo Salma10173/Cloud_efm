@@ -1,0 +1,6 @@
+[
+    {"id": 1, "idE": 2, "name": "J1", "poste": "P1","numero": 10},
+    {"id": 2, "idE": 4, "name": "J2", "poste": "P2","numero": 7},
+    {"id": 3, "idE": 3, "name": "J3", "poste": "P3","numero": 9},
+     {"id": 4, "idE": 4, "name": "J4", "poste": "P4","numero": 11}
+]
